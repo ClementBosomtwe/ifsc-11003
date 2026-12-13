@@ -1,0 +1,456 @@
+
+/* =========================================
+   DIGITAL SHIELD GHANA
+   Main CSS Stylesheet
+   ========================================= */
+
+
+/* 1. GENERAL PAGE STYLES */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    color: #243746;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: #087E8B;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #102A43;
+    text-decoration: underline;
+}
+
+
+/* 2. MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* 3. SKIP LINK */
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    background-color: #102A43;
+    color: #FFFFFF;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+
+/* 4. HEADER */
+
+.site-header {
+    background-color: #9d9fba;
+    color: #FFFFFF;
+    padding: 20px 0;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.brand:hover {
+    color: #1e2c3f;
+    text-decoration: none;
+}
+
+
+/* 5. NAVIGATION */
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    margin-left: 10px;
+}
+
+nav a {
+    color: #FFFFFF;
+    padding: 10px 12px;
+    display: block;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: #102A43;
+    text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+    color: #102A43;
+    background-color: #F4B942;
+}
+
+
+/* 6. HERO SECTIONS */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.hero-content {
+    width: 60%;
+}
+
+.hero h1 {
+    color: #638670;
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #526575;
+}
+
+.hero-image {
+    width: 35%;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+
+/* 7. SMALL INTRODUCTORY TEXT */
+
+.eyebrow {
+    color: #087E8B;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+/* 8. BUTTONS */
+
+.button-group {
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #087E8B;
+    color: #FFFFFF;
+    padding: 12px 22px;
+    margin: 5px;
+    border: 2px solid #087E8B;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #066773;
+    border-color: #066773;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.button-secondary {
+    background-color: #FFFFFF;
+    color: #102A43;
+    border: 2px solid #102A43;
+}
+
+.button-secondary:hover {
+    background-color: #102A43;
+    color: #FFFFFF;
+}
+
+
+/* 9. PAGE INTRODUCTION */
+
+.page-intro {
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 40px;
+}
+
+.page-intro h1 {
+    color: #3c6183;
+    font-size: 36px;
+}
+
+.page-intro p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #526575;
+    font-size: 18px;
+}
+
+
+/* 10. GENERAL SECTIONS */
+
+.section {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.section h2 {
+    color: #102A43;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    color: #102A43;
+    font-size: 20px;
+}
+
+
+/* 11. SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* 12. CARD LAYOUT */
+
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    width: 31%;
+    padding: 25px;
+    margin-bottom: 5px;
+    border: 1px solid #DCE6ED;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 5px;
+}
+
+.card p {
+    color: #526575;
+}
+
+.card a {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+/* 13. SUPPORT CARDS */
+
+.support-card {
+    width: 48%;
+}
+
+
+/* 14. HIGHLIGHTED SECTION */
+
+.section-highlight {
+    background-color: #E8F3F6;
+    padding: 45px 5%;
+    border-top: 1px solid #DCE6ED;
+    border-bottom: 1px solid #DCE6ED;
+}
+
+.section-highlight h2 {
+    color: #102A43;
+}
+
+
+/* 15. REMINDER BOX */
+
+.reminder {
+    background-color: #FFFFFF;
+    padding: 25px;
+}
+
+.reminder h2 {
+    color: #102A43;
+}
+
+
+/* 16. CHECKLIST */
+
+.check-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.check-list li {
+    margin-bottom: 12px;
+    padding-left: 30px;
+    position: relative;
+}
+
+.check-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #287A50;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+/* 17. BLOCKQUOTES */
+
+blockquote {
+    background-color: #FFF8E8;
+    border-left: 5px solid #F4B942;
+    padding: 20px;
+    margin: 20px 0;
+    color: #102A43;
+    font-style: italic;
+}
+
+
+/* 18. FAQ SECTION */
+
+.faq-list {
+    width: 100%;
+}
+
+.faq-item {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE6ED;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.faq-item h3 {
+    margin: 0;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 18px;
+    background-color: #FFFFFF;
+    color: #102A43;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-question:hover {
+    background-color: #E8F3F6;
+}
+
+.faq-question::after {
+    content: "+";
+    float: right;
+    color: #087E8B;
+    font-size: 20px;
+}
+
+.faq-question[aria-expanded="true"]::after {
+    content: "-";
+}
+
+.faq-answer {
+    padding: 15px 18px;
+    color: #526575;
+}
+
+.faq-answer[hidden] {
+    display: none;
+}
+
+
+/* 19. FOOTER */
+
+.site-footer {
+    background-color: #7b8fa2;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 10px;
+    margin-top: 30px;
+}
+
+.site-footer p {
+    margin-bottom: 10px;
+}
+
+.site-footer a {
+    color: #110e0e;
+    text-decoration: underline;
+}
+
+.site-footer a:hover {
+    color: #FFFFFF;
+}
+
+
+/* 20. KEYBOARD ACCESSIBILITY */
+
+a:focus,
+button:focus {
+    outline: 3px solid #F4B942;
+    outline-offset: 3px;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible) {
+    outline: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #F4B942;
+    outline-offset: 3px;
+}
+

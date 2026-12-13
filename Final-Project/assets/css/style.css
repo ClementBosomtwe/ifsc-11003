@@ -1,0 +1,858 @@
+
+/* =========================================
+   DIGITAL SHIELD GHANA
+   Main CSS Stylesheet
+   Safer Digital Lives. Stronger Communities.
+   ========================================= */
+
+
+/* GENERAL PAGE STYLES */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F4F8FB;
+    color: #243746;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: #087E8B;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #102A43;
+    text-decoration: underline;
+}
+
+p {
+    margin-top: 0;
+}
+
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* SKIP LINK */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 10px;
+    background-color: #102A43;
+    color: #FFFFFF;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+
+/* HEADER */
+.site-header {
+    background-color: #102A43;
+    color: #FFFFFF;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.brand:hover {
+    color: #F4B942;
+    text-decoration: none;
+}
+
+
+/* NAVIGATION */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin-left: 10px;
+}
+
+nav a {
+    color: #FFFFFF;
+    padding: 10px 12px;
+    display: block;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: #102A43;
+    background-color: #F4B942;
+    text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+    color: #102A43;
+    background-color: #F4B942;
+}
+
+
+/* HERO SECTIONS */
+.hero {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 80px;
+    padding-bottom: 60px;
+}
+
+/* Optional: Keep the left text column from stretching too wide */
+.hero > div:first-child {
+    max-width: 450px;
+}
+
+/* Increase or decrease this value to shift the image left */
+.hero > *:last-child {
+    margin-right: 105px;
+}
+
+.hero-content {
+    width: 60%;
+    max-width: 450px;
+}
+
+.hero h1,
+.hero h2 {
+    color: #102A43;
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #526575;
+}
+
+.hero-image {
+    width: 35%;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.home-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    margin: 0 auto;
+    height: 479px;
+}
+
+.hero .home-image {
+    margin-right: 1px;
+}
+
+
+/* SMALL INTRODUCTORY TEXT */
+.eyebrow {
+    color: #087E8B;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+/* BUTTONS */
+.button-group {
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #087E8B;
+    color: #FFFFFF;
+    padding: 12px 22px;
+    margin: 5px;
+    margin-top: 35px;
+    border: 2px solid #087E8B;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #066773;
+    border-color: #066773;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.button-secondary {
+    background-color: #FFFFFF;
+    color: #102A43;
+    border: 2px solid #102A43;
+}
+
+.button-secondary:hover {
+    background-color: #102A43;
+    color: #FFFFFF;
+}
+
+
+/* PAGE INTRODUCTION */
+.page-intro {
+    text-align: center;
+    padding-top: 60px;
+    padding-bottom: 40px;
+}
+
+.page-intro h1 {
+    color: #102A43;
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+.page-intro p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #526575;
+    font-size: 18px;
+}
+
+
+/* GENERAL SECTIONS */
+.section {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.section h2 {
+    color: #102A43;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.section h3 {
+    color: #102A43;
+    font-size: 20px;
+}
+
+
+/* SECTION HEADINGS */
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading p {
+    max-width: 750px;
+    margin: 10px auto;
+    color: #526575;
+}
+
+/* Website Brand and Logo */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    background-color: rgb(191, 167, 128);
+    border-radius: 35px;
+}
+
+/* CARD LAYOUT */
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    flex: 1 1 230px;
+    padding: 25px;
+    border: 1px solid #DCE6ED;
+    border-top: 4px solid #087E8B;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 5px;
+}
+
+.card p {
+    color: #526575;
+}
+
+.card a:not(.button) {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+/* SUPPORT CARDS */
+.support-card {
+    flex: 1 1 320px;
+}
+
+.support-card .button {
+    margin-left: 0;
+}
+
+
+/* HIGHLIGHTED SECTION */
+.section-highlight {
+    background-color: #E8F3F6;
+    padding: 45px 0;
+    border-top: 1px solid #DCE6ED;
+    border-bottom: 1px solid #DCE6ED;
+}
+
+.section-highlight h2 {
+    color: #102A43;
+}
+
+
+/* REMINDER BOX */
+.reminder {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-left: 6px solid #F4B942;
+    border-radius: 5px;
+}
+
+.reminder h2 {
+    color: #102A43;
+}
+
+
+/* CHECKLIST */
+.check-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.check-list li {
+    margin-bottom: 12px;
+    padding-left: 30px;
+    position: relative;
+}
+
+.check-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #287A50;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+/* NUMBERED LIST */
+.numbered-list {
+    padding-left: 25px;
+}
+
+.numbered-list li {
+    margin-bottom: 12px;
+}
+
+
+/* BLOCKQUOTES */
+blockquote {
+    background-color: #FFF8E8;
+    border-left: 5px solid #F4B942;
+    padding: 20px;
+    margin: 20px 0;
+    color: #102A43;
+    font-style: italic;
+}
+
+
+/* SCAM WARNING SIGNS AND VIDEO */
+.warning-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.warning-signs {
+    width: 48%;
+}
+
+.warning-signs h3,
+.warning-video h3 {
+    color: #102A43;
+    margin-top: 0;
+}
+
+.warning-video h3 {
+    text-align: center;
+}
+
+.warning-video {
+    width: 48%;
+    background-color: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #DCE6ED;
+    border-radius: 10px;
+}
+
+.warning-video video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+    background-color: #102A43;
+}
+
+.video-caption {
+    color: #526575;
+    font-size: 14px;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+
+/* SLICK IMAGE CAROUSEL */
+.hero-image .slider-for {
+    width: 120%;
+    margin-bottom: 15px;
+}
+
+.hero-image .slider-for img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Thumbnail images */
+.hero-image .slider-nav {
+    width: 120%;
+    margin-top: 0;
+}
+
+.hero-image .slider-nav img {
+    width: 100%;
+    height: 85px;
+    object-fit: cover;
+    cursor: pointer;
+    opacity: 0.2;
+    border-radius: 5px;
+}
+
+/* Highlight the selected thumbnail */
+.hero-image .slider-nav .slick-current img {
+    opacity: 1;
+    border: 1.5px solid #F4B942;
+}
+
+/* Space between thumbnails */
+.hero-image .slider-nav .slick-slide {
+    padding: 0 4px;
+}
+
+/* Keep carousel images inside their containers */
+.hero-image .slick-list {
+    overflow: hidden;
+}
+
+/* Carousel arrow and dot colors */
+.slick-autoplay-toggle-button,
+.slick-prev .slick-prev-icon,
+.slick-next .slick-next-icon,
+.slick-dots li button .slick-dot-icon,
+.slick-dots li.slick-active button .slick-dot-icon {
+    color: #102A43;
+}
+
+/* Keyboard focus for carousel controls */
+.slick-next:focus .slick-next-icon,
+.slick-next:focus .slick-prev-icon,
+.slick-prev:focus .slick-next-icon,
+.slick-prev:focus .slick-prev-icon,
+.slick-dots li button:focus .slick-dot-icon:before,
+.slick-dots li.slick-active button:focus .slick-dot-icon,
+.slick-autoplay-toggle-button:focus {
+    outline: 1px solid #087E8B;
+    outline-offset: 3px;
+}
+
+
+
+/* =========================================
+   FREQUENTLY ASKED QUESTIONS
+========================================= */
+
+.faq-question::after {
+    content: "+";
+    float: right;
+    color: #087E8B;
+    font-size: 20px;
+}
+
+.faq-question[aria-expanded="true"]::after {
+    content: "-";
+}
+
+.faq-list {
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+/* Individual FAQ box */
+.faq-item {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE6ED;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.faq-item h3 {
+    margin: 0;
+}
+
+/* FAQ question button */
+.faq-question {
+    width: 100%;
+    padding: 18px 20px;
+    background-color: #FFFFFF;
+    color: #102A43;
+    border: none;
+    text-align: left;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Change question background when hovering */
+.faq-question:hover {
+    background-color: #F4F8FB;
+}
+
+/* Plus and minus symbols */
+.faq-question::after {
+    content: "+";
+    float: right;
+    color: #087E8B;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+.faq-question[aria-expanded="true"]::after {
+    content: "-";
+    float: right;
+    color: #087E8B;
+    font-size: 15px;
+    margin-left: 20px;
+}
+
+/* Keyboard focus for FAQ buttons */
+.faq-question:focus-visible {
+    outline: 3px solid #087E8B;
+    outline-offset: -3px;
+}
+
+/* FAQ answer area */
+.faq-answer {
+    background-color: #FFF4D6;
+    border-top: 1px solid #F4B942;
+    padding: 18px 20px;
+    margin: 0 15px 15px;
+    border-radius: 0 0 8px 8px;
+    color: #243746;
+    line-height: 1.7;
+}
+
+/* Remove extra space below the last answer paragraph */
+.faq-answer p:last-child {
+    margin-bottom: 0;
+}
+
+/* Important Safety Tip label */
+.safety-label {
+    display: inline-block;
+    background-color: #FCE3A5;
+    color: #243746;
+    border-left: 4px solid #E5A000;
+    border-radius: 5px;
+    padding: 7px 12px;
+    font-weight: bold;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/* Change warning label when hovering */
+.safety-label:hover {
+    background-color: #E5A000;
+    color: #102A43;
+    cursor: pointer;
+}
+
+/* Keyboard focus for the safety label */
+.safety-label:focus-visible {
+    outline: 3px solid #087E8B;
+    outline-offset: 3px;
+}
+
+/* Keep hidden FAQ answers hidden */
+.faq-answer[hidden] {
+    display: none;
+}
+
+/* Responsive FAQ design */
+@media (max-width: 600px) {
+
+    .faq-list {
+        margin: 20px auto;
+    }
+
+    .faq-question {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .faq-answer {
+        padding: 15px;
+        margin: 0 10px 10px;
+    }
+
+    .safety-label {
+        font-size: 14px;
+    }
+
+}
+
+
+/* FOOTER */
+.site-footer {
+    background-color: #102A43;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 10px;
+    margin-top: 30px;
+}
+
+.site-footer p {
+    margin-bottom: 10px;
+}
+
+.site-footer a {
+    color: #F4B942;
+    text-decoration: underline;
+}
+
+.site-footer a:hover {
+    color: #FFFFFF;
+} */
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+a:focus,
+button:focus {
+    outline: 3px solid #F4B942;
+    outline-offset: 3px;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible) {
+    outline: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #F4B942;
+    outline-offset: 3px;
+}
+
+
+/* TABLET SCREENS */
+
+@media screen and (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    nav li {
+        margin: 5px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 25px;
+        padding: 75px 20px;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 550px;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 80%;
+        margin-top: 20px;
+    }
+
+    .home-image {
+        width: 80%;
+        margin-top: 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .warning-layout {
+        flex-direction: column;
+    }
+
+    .warning-signs,
+    .warning-video {
+        width: 100%;
+    }
+}
+
+
+/* SMALL MOBILE SCREENS */
+
+@media screen and (max-width: 500px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .brand {
+        font-size: 19px;
+        text-align: center;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .page-intro {
+        padding-top: 40px;
+    }
+
+    .page-intro h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        flex-basis: 100%;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .button {
+        display: block;
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .reminder {
+        padding: 18px;
+    }
+
+    .section-highlight {
+        padding: 35px 0;
+    }
+
+    .warning-video {
+        padding: 15px;
+    }
+}

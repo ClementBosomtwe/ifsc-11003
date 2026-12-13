@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img" aria-labelledby="title desc">
+  <title id="title">Digital safety illustration</title>
+  <desc id="desc">A smartphone protected by a large shield with a check mark.</desc>
+  <rect x="126" y="38" width="228" height="344" rx="30" fill="#f4c45f"/>
+  <rect x="142" y="58" width="196" height="304" rx="20" fill="#ffffff"/>
+  <rect x="205" y="72" width="70" height="8" rx="4" fill="#d8e4e6"/>
+  <rect x="164" y="105" width="152" height="14" rx="7" fill="#d8e4e6"/>
+  <rect x="164" y="132" width="110" height="10" rx="5" fill="#d8e4e6"/>
+  <rect x="164" y="165" width="152" height="76" rx="12" fill="#eaf5f3"/>
+  <path d="M188 202l18 18 38-42" fill="none" stroke="#087e78" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M240 172l82 30v57c0 54-35 92-82 116-47-24-82-62-82-116v-57z" fill="#123047" stroke="#ffffff" stroke-width="9"/>
+  <path d="M202 258l26 26 54-61" fill="none" stroke="#f4c45f" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="240" cy="338" r="8" fill="#d8e4e6"/>
+</svg>

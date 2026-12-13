@@ -1,0 +1,23 @@
+/* Main webpage font */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+body h1 {
+    text-align: center;
+}
+
+/* Reflection heading */
+.reflection h2 {
+    text-decoration: underline;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Progressive Enhancement heading */
+.progressive-enhancement h2 {
+    text-align: center;
+}
