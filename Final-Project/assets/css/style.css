@@ -707,13 +707,6 @@ blockquote {
 
 
 /* KEYBOARD ACCESSIBILITY */
-
-a:focus,
-button:focus {
-    outline: 3px solid #F4B942;
-    outline-offset: 3px;
-}
-
 a:focus:not(:focus-visible),
 button:focus:not(:focus-visible) {
     outline: none;
@@ -727,7 +720,6 @@ button:focus-visible {
 
 
 /* TABLET SCREENS */
-
 @media screen and (max-width: 768px) {
 
     .header-content {
